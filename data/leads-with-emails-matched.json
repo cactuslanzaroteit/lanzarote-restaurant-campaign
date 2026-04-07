@@ -1,0 +1,404 @@
+[
+  {
+    "name": "Restaurante La Chalana (The Flatboat)",
+    "url": "http://www.turismomarinerolanzarote.com/",
+    "rating": 4.6,
+    "score": 0,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": false,
+      "titleLength": 0,
+      "hasH1": false,
+      "h1Count": 0,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 4,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "No title tag",
+        "No H1 tag",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "info@turismomarinerolanzarote.com",
+      "legal@turismomarinerolanzarote.com",
+      "reservas@turismomarinerolanzarote.com"
+    ],
+    "enrichedPhones": [
+      "646744188"
+    ]
+  },
+  {
+    "name": "Restaurante El Cangrejo Rojo",
+    "url": "https://restaurantecangrejorojo.com/",
+    "rating": 4.6,
+    "score": 0,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": false,
+      "titleLength": 0,
+      "hasH1": false,
+      "h1Count": 0,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 0,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "No title tag",
+        "No H1 tag",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "info@grandrestaurant.com",
+      "info@restaurantecangrejorojo.com"
+    ],
+    "enrichedPhones": [
+      "+5434567633",
+      "+34928512191"
+    ]
+  },
+  {
+    "name": "Kentia, Gourmet Club",
+    "url": "https://aylanz.com/en/gastronomia/kentia-gourmet-club/",
+    "rating": 4.4,
+    "score": 0,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": false,
+      "titleLength": 0,
+      "hasH1": false,
+      "h1Count": 0,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 0,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "No title tag",
+        "No H1 tag",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "info@aylanz.com",
+      "reservas@alondravillas.com",
+      "recepcion@laislayelmar.com",
+      "booking@lanzarotegolf.com",
+      "dpd@martinezhermanos.com",
+      "reservas@laislayelmar.com",
+      "dpd@martinezabolafio.com"
+    ],
+    "enrichedPhones": [
+      "+34928514342",
+      "+34682214628",
+      "+34928513725",
+      "+34928514050"
+    ]
+  },
+  {
+    "name": "Restaurante La Cocina de Colacho",
+    "url": "http://www.lacocinadecolacho.com/",
+    "rating": 4.8,
+    "score": 5,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": true,
+      "titleLength": 21,
+      "hasH1": true,
+      "h1Count": 1,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 11,
+      "linkCount": 1,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "Title length 21 (optimal: 30-60)",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 21 (optimal: 30-60)",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "reservas@lacocinadecolacho.com",
+      "patrickms@novagestionconsultores.com"
+    ],
+    "enrichedPhones": [
+      "00676763814"
+    ]
+  },
+  {
+    "name": "Lani’s Gourmet Restaurant",
+    "url": "https://www.lanissuites.com/accommodation/restaurante/",
+    "rating": 4.7,
+    "score": 5,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": true,
+      "titleLength": 13,
+      "hasH1": true,
+      "h1Count": 1,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 11,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "Title length 13 (optimal: 30-60)",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "hotel@lanissuites.com",
+      "guestexperience@lanissuites.com"
+    ],
+    "enrichedPhones": [
+      "+34648578964"
+    ]
+  },
+  {
+    "name": "Kamezí Restaurant",
+    "url": "https://www.kamezi.restaurant/",
+    "rating": 4.7,
+    "score": 5,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": true,
+      "titleLength": 13,
+      "hasH1": true,
+      "h1Count": 1,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 11,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "Title length 13 (optimal: 30-60)",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "info@kamezi.restaurant",
+      "info@villaskamezi.com",
+      "dpd@grupokamezi.com"
+    ],
+    "enrichedPhones": [
+      "+34626873695"
+    ]
+  },
+  {
+    "name": "Restaurante Finca De La Florida",
+    "url": "https://hotelfincalaflorida.com/restaurante-lanzarote/?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=restaurante-finca-florida&utm_content=web-button",
+    "rating": 4.6,
+    "score": 5,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": true,
+      "titleLength": 13,
+      "hasH1": true,
+      "h1Count": 1,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 11,
+      "linkCount": 0,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "Title length 13 (optimal: 30-60)",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "reservas@hotelfincalaflorida.com",
+      "fincalafloridarestaurante@gmail.com",
+      "info@playassur.com"
+    ],
+    "enrichedPhones": [
+      "+34928521124",
+      "+34711039948"
+    ]
+  },
+  {
+    "name": "Atlantico Lounge",
+    "url": "http://www.sebastyans.com/",
+    "rating": 4.6,
+    "score": 5,
+    "analysis": {
+      "hasMetaViewport": false,
+      "hasMetaDescription": false,
+      "hasTitle": true,
+      "titleLength": 21,
+      "hasH1": true,
+      "h1Count": 1,
+      "hasImages": false,
+      "imageCount": 0,
+      "hasNav": false,
+      "hasFooter": false,
+      "hasForm": false,
+      "hasCTA": false,
+      "hasResponsiveCSS": false,
+      "hasBootstrap": false,
+      "hasTailwind": false,
+      "hasJQuery": false,
+      "hasModernFramework": false,
+      "wordCount": 11,
+      "linkCount": 1,
+      "scriptCount": 0,
+      "styleCount": 0,
+      "issues": [
+        "No mobile viewport meta tag",
+        "No meta description",
+        "Title length 21 (optimal: 30-60)",
+        "No clear CTA detected"
+      ]
+    },
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 21 (optimal: 30-60)",
+      "No clear CTA detected"
+    ],
+    "enrichedEmails": [
+      "info@divicocktailbar.com",
+      "atlantico@sebastyans.com",
+      "reservas@sebastyans.com"
+    ],
+    "enrichedPhones": []
+  }
+]

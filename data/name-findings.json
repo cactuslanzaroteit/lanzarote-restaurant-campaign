@@ -1,0 +1,30 @@
+[
+  {
+    "instagram": "@sebastyansatlanticolounge",
+    "restaurant": "Atlantico Lounge",
+    "name": "Sebastyan Nechifor",
+    "source": "Instagram full name",
+    "confidence": "HIGH"
+  },
+  {
+    "instagram": "@lacabanamacher",
+    "restaurant": "La Cabaña Macher Restaurante",
+    "name": "Debs",
+    "source": "Instagram full name (possibly owner)",
+    "confidence": "MEDIUM"
+  },
+  {
+    "instagram": "@restaurante_la_flamenca",
+    "restaurant": "Restaurante La Flamenca",
+    "name": "Family run",
+    "source": "Bio mentions \"100% small family run restaurant\"",
+    "confidence": "LOW - no specific name"
+  },
+  {
+    "instagram": "@lacarmencitadelpuerto",
+    "restaurant": "La Carmencita del Puerto",
+    "name": "Carmen (likely)",
+    "source": "Business name suggests owner named Carmen",
+    "confidence": "LOW - inferred"
+  }
+]

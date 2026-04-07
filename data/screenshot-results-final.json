@@ -1,0 +1,21 @@
+{
+  "success": 39,
+  "failed": 3,
+  "errors": [
+    {
+      "name": "Atlantico Lounge",
+      "url": "http://www.sebastyans.com/",
+      "error": "Screenshot failed"
+    },
+    {
+      "name": "Cafe La Ola",
+      "url": "https://www.laolalanzarote.com/",
+      "error": "Screenshot failed"
+    },
+    {
+      "name": "La Taberna Del Mar",
+      "url": "http://tabernadelmarlanzarote.es/",
+      "error": "Screenshot failed"
+    }
+  ]
+}

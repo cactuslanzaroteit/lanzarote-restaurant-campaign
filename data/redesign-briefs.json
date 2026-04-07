@@ -1,0 +1,512 @@
+[
+  {
+    "name": "Sabores Tapas and Restaurant",
+    "url": "http://www.saboreslanzarote.com/",
+    "domain": "saboreslanzarote.com",
+    "cuisineType": "Tapas Bar",
+    "rating": 4.9,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "Multiple H1 tags (2)",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Sabores Tapas and Restaurant\" (Tapas Bar) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Antonio Restaurante",
+    "url": "http://www.antoniorestaurantelanzarote.es/",
+    "domain": "antoniorestaurantelanzarote.es",
+    "cuisineType": "Restaurant",
+    "rating": 4.9,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "Multiple H1 tags (2)",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Antonio Restaurante\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "La Cabaña Macher Restaurante",
+    "url": "http://www.lacabanamacher.com/",
+    "domain": "lacabanamacher.com",
+    "cuisineType": "Restaurant",
+    "rating": 4.8,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"La Cabaña Macher Restaurante\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Montmartre Bistro",
+    "url": "http://www.montmartrebistro.com/",
+    "domain": "montmartrebistro.com",
+    "cuisineType": "Bistro",
+    "rating": 4.8,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Montmartre Bistro\" (Bistro) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Casa Cabana",
+    "url": "http://www.casacabana.es/",
+    "domain": "casacabana.es",
+    "cuisineType": "Restaurant",
+    "rating": 4.8,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Casa Cabana\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Citurna Casual Food",
+    "url": "http://www.citurnacasualfood.com/",
+    "domain": "citurnacasualfood.com",
+    "cuisineType": "Restaurant",
+    "rating": 4.8,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Citurna Casual Food\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "La Despensa De Maria",
+    "url": "https://www.despensademaria.com/",
+    "domain": "despensademaria.com",
+    "cuisineType": "Restaurant",
+    "rating": 4.7,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "Multiple H1 tags (2)",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"La Despensa De Maria\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Pride of India",
+    "url": "http://www.prideofindia.es/",
+    "domain": "prideofindia.es",
+    "cuisineType": "Indian Restaurant",
+    "rating": 4.7,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Pride of India\" (Indian Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Restaurante La Chalana (The Flatboat)",
+    "url": "http://www.turismomarinerolanzarote.com/",
+    "domain": "turismomarinerolanzarote.com",
+    "cuisineType": "Restaurant",
+    "rating": 4.6,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "No title tag",
+      "No H1 tag",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Restaurante La Chalana (The Flatboat)\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  },
+  {
+    "name": "Restaurant Casa Carlos",
+    "url": "https://www.casacarlosrestaurante.com/",
+    "domain": "casacarlosrestaurante.com",
+    "cuisineType": "Restaurant",
+    "rating": 4.6,
+    "issues": [
+      "No mobile viewport meta tag",
+      "No meta description",
+      "Title length 13 (optimal: 30-60)",
+      "Multiple H1 tags (2)",
+      "No clear CTA detected"
+    ],
+    "brief": {
+      "currentIssues": [
+        "No mobile responsiveness",
+        "No meta description (terrible for SEO)",
+        "No clear call-to-action",
+        "Outdated design (looks like 2005)"
+      ],
+      "designGoals": [
+        "Modern, mobile-first responsive design",
+        "Clear hero section with reservation CTA",
+        "Beautiful food photography showcase",
+        "Easy-to-find contact info & location",
+        "Online reservation integration",
+        "Social media integration",
+        "SEO optimized structure"
+      ],
+      "colorPalette": {
+        "primary": "#1a1a1a",
+        "secondary": "#c9a959",
+        "background": "#fafafa",
+        "text": "#333333"
+      },
+      "typography": {
+        "headings": "Playfair Display",
+        "body": "Inter"
+      },
+      "sections": [
+        "Hero with full-width food image + reservation button",
+        "About section with chef story",
+        "Menu highlights with prices",
+        "Photo gallery",
+        "Customer reviews",
+        "Location map + contact info",
+        "Footer with social links"
+      ],
+      "imagePrompt": "Modern luxury restaurant website redesign for \"Restaurant Casa Carlos\" (Restaurant) in Lanzarote. Clean minimalist design with hero section featuring beautiful food photography, elegant typography (Playfair Display headings), gold accent colors on dark background, mobile-responsive layout, clear reservation CTA button, photo gallery section, customer reviews section, location map. Ultra modern web design, UI/UX best practices, high conversion layout. No text overlays."
+    }
+  }
+]

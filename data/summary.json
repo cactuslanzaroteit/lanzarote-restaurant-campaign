@@ -1,0 +1,519 @@
+{
+  "totalRestaurants": 107,
+  "withWebsites": 78,
+  "withoutWebsites": 29,
+  "topRated": [
+    {
+      "name": "Hidden Gem, Club Guacimeta, Matagorda",
+      "rating": 4.9,
+      "reviews": 129,
+      "website": "https://hiddengemlanzarote.com/#about"
+    },
+    {
+      "name": "Knela Café | Cafetería Desayuno Brunch Lanzarote",
+      "rating": 4.9,
+      "reviews": 160,
+      "website": "https://www.instagram.com/knela.cafe_oficial/"
+    },
+    {
+      "name": "Vive Libre",
+      "rating": 4.9,
+      "reviews": 154,
+      "website": "https://www.facebook.com/profile.php?id=61553278683269"
+    },
+    {
+      "name": "Oasis Cocktail & Tapas Terrace",
+      "rating": 4.9,
+      "reviews": 352,
+      "website": "https://www.facebook.com/oasismatagorda"
+    },
+    {
+      "name": "Katu Taberna - Wine & Tapas 🍷",
+      "rating": 4.9,
+      "reviews": 158,
+      "website": null
+    },
+    {
+      "name": "Sabores Tapas and Restaurant",
+      "rating": 4.9,
+      "reviews": 206,
+      "website": "http://www.saboreslanzarote.com/"
+    },
+    {
+      "name": "FUFU",
+      "rating": 4.9,
+      "reviews": 644,
+      "website": "https://www.facebook.com/huang.lin.7587"
+    },
+    {
+      "name": "Antonio Restaurante",
+      "rating": 4.9,
+      "reviews": 591,
+      "website": "http://www.antoniorestaurantelanzarote.es/"
+    },
+    {
+      "name": "Tulum Beach Club",
+      "rating": 4.9,
+      "reviews": 221,
+      "website": "https://www.instagram.com/tulumbeachclublanzarote/"
+    },
+    {
+      "name": "Casual.Seafood",
+      "rating": 4.9,
+      "reviews": 468,
+      "website": null
+    },
+    {
+      "name": "DIVINE INDIA",
+      "rating": 4.8,
+      "reviews": 604,
+      "website": null
+    },
+    {
+      "name": "La Terracita de Flores",
+      "rating": 4.8,
+      "reviews": 421,
+      "website": null
+    },
+    {
+      "name": "DELHI DELICIOUS Authentic Indian Restaurant",
+      "rating": 4.8,
+      "reviews": 355,
+      "website": null
+    },
+    {
+      "name": "Restaurante La Cocina de Colacho",
+      "rating": 4.8,
+      "reviews": 486,
+      "website": "http://www.lacocinadecolacho.com/"
+    },
+    {
+      "name": "Casa Rafa Restaurante De Mar",
+      "rating": 4.8,
+      "reviews": 5090,
+      "website": "https://www.casarafarestaurantedemar.com/"
+    },
+    {
+      "name": "La Cabaña Macher Restaurante",
+      "rating": 4.8,
+      "reviews": 455,
+      "website": "http://www.lacabanamacher.com/"
+    },
+    {
+      "name": "Bar Cafeteria El Pisquito",
+      "rating": 4.8,
+      "reviews": 2811,
+      "website": null
+    },
+    {
+      "name": "La Carmencita del Puerto",
+      "rating": 4.8,
+      "reviews": 1658,
+      "website": "https://lacarmencitadelpuerto.proweb10.com/"
+    },
+    {
+      "name": "La Forgia restaurant (solos adultos)",
+      "rating": 4.8,
+      "reviews": 305,
+      "website": "https://www.laforgiarestaurant.es/"
+    },
+    {
+      "name": "Restaurante Mirador de Los Valles",
+      "rating": 4.8,
+      "reviews": 1730,
+      "website": null
+    }
+  ],
+  "websitesToScreenshot": [
+    {
+      "name": "Hidden Gem, Club Guacimeta, Matagorda",
+      "website": "https://hiddengemlanzarote.com/#about",
+      "rating": 4.9
+    },
+    {
+      "name": "Knela Café | Cafetería Desayuno Brunch Lanzarote",
+      "website": "https://www.instagram.com/knela.cafe_oficial/",
+      "rating": 4.9
+    },
+    {
+      "name": "Vive Libre",
+      "website": "https://www.facebook.com/profile.php?id=61553278683269",
+      "rating": 4.9
+    },
+    {
+      "name": "Oasis Cocktail & Tapas Terrace",
+      "website": "https://www.facebook.com/oasismatagorda",
+      "rating": 4.9
+    },
+    {
+      "name": "Sabores Tapas and Restaurant",
+      "website": "http://www.saboreslanzarote.com/",
+      "rating": 4.9
+    },
+    {
+      "name": "FUFU",
+      "website": "https://www.facebook.com/huang.lin.7587",
+      "rating": 4.9
+    },
+    {
+      "name": "Antonio Restaurante",
+      "website": "http://www.antoniorestaurantelanzarote.es/",
+      "rating": 4.9
+    },
+    {
+      "name": "Tulum Beach Club",
+      "website": "https://www.instagram.com/tulumbeachclublanzarote/",
+      "rating": 4.9
+    },
+    {
+      "name": "Restaurante La Cocina de Colacho",
+      "website": "http://www.lacocinadecolacho.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "Casa Rafa Restaurante De Mar",
+      "website": "https://www.casarafarestaurantedemar.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "La Cabaña Macher Restaurante",
+      "website": "http://www.lacabanamacher.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "La Carmencita del Puerto",
+      "website": "https://lacarmencitadelpuerto.proweb10.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "La Forgia restaurant (solos adultos)",
+      "website": "https://www.laforgiarestaurant.es/",
+      "rating": 4.8
+    },
+    {
+      "name": "KOI",
+      "website": "https://www.barcelo.com/es-es/barcelo-lanzarote-active-resort/gastronomia/restaurante-koi/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7279rK",
+      "rating": 4.8
+    },
+    {
+      "name": "Dolmen Restaurant",
+      "website": "https://www.facebook.com/Dolmen-Bar-448923365275879/?fref=ts",
+      "rating": 4.8
+    },
+    {
+      "name": "Mumbai Masala Jameos Playa",
+      "website": "https://www.mumbaimasalarestaurants.com/es",
+      "rating": 4.8
+    },
+    {
+      "name": "El Guachinche de Luis",
+      "website": "https://www.facebook.com/elGuachinchedeLuiss",
+      "rating": 4.8
+    },
+    {
+      "name": "Montmartre Bistro",
+      "website": "http://www.montmartrebistro.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "Casa Cabana",
+      "website": "http://www.casacabana.es/",
+      "rating": 4.8
+    },
+    {
+      "name": "Lost World Restaurant",
+      "website": "https://rooftopbiosfera.com/lost-world-restaurant/",
+      "rating": 4.8
+    },
+    {
+      "name": "Citurna Casual Food",
+      "website": "http://www.citurnacasualfood.com/",
+      "rating": 4.8
+    },
+    {
+      "name": "Ikarus",
+      "website": "https://www.facebook.com/pages/category/Spanish-Restaurant/Ikarus-Restaurant-401234983220272/",
+      "rating": 4.7
+    },
+    {
+      "name": "La Despensa De Maria",
+      "website": "https://www.despensademaria.com/",
+      "rating": 4.7
+    },
+    {
+      "name": "El rincón simple gastro bar",
+      "website": "https://www.facebook.com/pages/category/Tapas-Bar---Restaurant/El-Rinc%C3%B3n-Simple-Gastro-Bar-105956984680362/",
+      "rating": 4.7
+    },
+    {
+      "name": "Pride of India",
+      "website": "http://www.prideofindia.es/",
+      "rating": 4.7
+    },
+    {
+      "name": "Restaurante El Barquillo (El Sótano)",
+      "website": "https://www.facebook.com/barelbarquillo",
+      "rating": 4.7
+    },
+    {
+      "name": "Alma Tapas & +",
+      "website": "https://www.facebook.com/almatapasymas/",
+      "rating": 4.7
+    },
+    {
+      "name": "Devon Restaurant and Bar",
+      "website": "https://www.facebook.com/DevonRestaurant",
+      "rating": 4.7
+    },
+    {
+      "name": "Tamasha Playa Blanca | Best Indian Restaurant in Lanzarote",
+      "website": "https://tamashaplayablanca.com/",
+      "rating": 4.7
+    },
+    {
+      "name": "Montmartre",
+      "website": "https://www.facebook.com/restaurantemontmartrelanzarote",
+      "rating": 4.7
+    },
+    {
+      "name": "Lani’s Gourmet Restaurant",
+      "website": "https://www.lanissuites.com/accommodation/restaurante/",
+      "rating": 4.7
+    },
+    {
+      "name": "Kamezí Restaurant",
+      "website": "https://www.kamezi.restaurant/",
+      "rating": 4.7
+    },
+    {
+      "name": "La Dolce Vita",
+      "website": "https://www.barcelo.com/es-es/barcelo-lanzarote-active-resort/gastronomia/restaurante-la-dolce-vita/?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=7279rLDV",
+      "rating": 4.7
+    },
+    {
+      "name": "Restaurante La toscana costa Teguise",
+      "website": "https://latoscanacostateguise.es/",
+      "rating": 4.7
+    },
+    {
+      "name": "Restaurante La Casona de Yaiza",
+      "website": "http://www.lacasonadeyaizarestaurante.com/",
+      "rating": 4.7
+    },
+    {
+      "name": "El Pescador casa barriguita",
+      "website": "https://www.facebook.com/Restaurante-El-Pescador-Casa-Barriguita-108730641305531",
+      "rating": 4.7
+    },
+    {
+      "name": "Lomo Alto",
+      "website": "https://lomoalto.wordpress.com/",
+      "rating": 4.7
+    },
+    {
+      "name": "Restaurante Finca De La Florida",
+      "website": "https://hotelfincalaflorida.com/restaurante-lanzarote/?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_term=restaurante-finca-florida&utm_content=web-button",
+      "rating": 4.6
+    },
+    {
+      "name": "El Laurel",
+      "website": "https://www.ellaurellanzarote.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante La Chalana (The Flatboat)",
+      "website": "http://www.turismomarinerolanzarote.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante Lilium",
+      "website": "https://restaurantelilium.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Tamasha Puerto del carmen | Best Indian Restaurant in Lanzarote",
+      "website": "https://tamashapuerto.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante La Chalana Del Charco",
+      "website": "https://lachalanadelcharco.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurant Casa Carlos",
+      "website": "https://www.casacarlosrestaurante.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Mirador de las Salinas",
+      "website": "http://miradordelassalinas.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Jungle Vibes At The Marina",
+      "website": "https://junglevibesatthemarina.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante La Flamenca",
+      "website": "http://www.laflamenca.eu/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante Amanecer",
+      "website": "https://m.facebook.com/Restaurante-Amanecer-781418971922089/",
+      "rating": 4.6
+    },
+    {
+      "name": "Restaurante El Cangrejo Rojo",
+      "website": "https://restaurantecangrejorojo.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Bar Andalucia 1960",
+      "website": "https://www.instagram.com/bar_andalucia_1960",
+      "rating": 4.6
+    },
+    {
+      "name": "Strava - Vermuteria",
+      "website": "http://www.barstrava.es/",
+      "rating": 4.6
+    },
+    {
+      "name": "Palacio Ico",
+      "website": "https://hotelpalacioico.com/es/restaurante/",
+      "rating": 4.6
+    },
+    {
+      "name": "Atlantico Lounge",
+      "website": "http://www.sebastyans.com/",
+      "rating": 4.6
+    },
+    {
+      "name": "Los-Amigos Cafe Bar",
+      "website": "http://www.los-amigos.es/",
+      "rating": 4.6
+    },
+    {
+      "name": "La Tapita",
+      "website": "http://www.facebook.com/BARSAMSARAPLAYABLANCA",
+      "rating": 4.5
+    },
+    {
+      "name": "La Aulaga Costa Teguise Lanzarote",
+      "website": "https://www.facebook.com/La.aulaga/",
+      "rating": 4.5
+    },
+    {
+      "name": "Vino + Lanzarote Bar",
+      "website": "https://www.facebook.com/VinoMasLanzarote/",
+      "rating": 4.5
+    },
+    {
+      "name": "La Cascada Restaurant",
+      "website": "http://www.restaurante-lacascada.com/",
+      "rating": 4.5
+    },
+    {
+      "name": "La Katedral",
+      "website": "http://lakatedral.com/",
+      "rating": 4.5
+    },
+    {
+      "name": "Taberna De Nino",
+      "website": "https://tabernadenino.shop/",
+      "rating": 4.5
+    },
+    {
+      "name": "Restaurante las cadenas",
+      "website": "https://www.instagram.com/lascadenasgrill",
+      "rating": 4.5
+    },
+    {
+      "name": "Restaurante El Caleton",
+      "website": "https://www.facebook.com/restaurantecaleton/",
+      "rating": 4.5
+    },
+    {
+      "name": "Restaurante Cocina del Puerto",
+      "website": "https://restaurantecocinadelpuerto.es/",
+      "rating": 4.5
+    },
+    {
+      "name": "Bodega Santa Barbara",
+      "website": "https://www.bodegasantabarbara.com/",
+      "rating": 4.5
+    },
+    {
+      "name": "Restaurante El Tenique",
+      "website": "https://www.instagram.com/el_tenique/",
+      "rating": 4.5
+    },
+    {
+      "name": "Restaurante Carbón Carbón",
+      "website": "https://www.instagram.com/carboncarbonrestaurante/",
+      "rating": 4.5
+    },
+    {
+      "name": "Taberna El Bocadito",
+      "website": "https://tabernaelbocadito.shop/",
+      "rating": 4.4
+    },
+    {
+      "name": "LA CAÑA TAPAS BAR",
+      "website": "https://www.facebook.com/profile.php?id=100072607454708",
+      "rating": 4.4
+    },
+    {
+      "name": "Cafe La Ola",
+      "website": "https://www.laolalanzarote.com/",
+      "rating": 4.4
+    },
+    {
+      "name": "Restaurante Terraza Playa",
+      "website": "https://restauranteterrazaplaya.shop/",
+      "rating": 4.4
+    },
+    {
+      "name": "Restaurante Mirador El Roque",
+      "website": "https://www.facebook.com/Restaurante-Mirador-El-Roque-1830235617061116/",
+      "rating": 4.4
+    },
+    {
+      "name": "Kentia, Gourmet Club",
+      "website": "https://aylanz.com/en/gastronomia/kentia-gourmet-club/",
+      "rating": 4.4
+    },
+    {
+      "name": "Restaurante Puerto Bahía",
+      "website": "https://restaurantepuertobahia.com/",
+      "rating": 4.4
+    },
+    {
+      "name": "Amura",
+      "website": "https://www.grupoamura.com/es/restaurant/amura",
+      "rating": 4.4
+    },
+    {
+      "name": "Berrugo Tapas Bar",
+      "website": "http://www.berrugotapasbar.com/",
+      "rating": 4.4
+    },
+    {
+      "name": "Restaurant Costa Azul",
+      "website": "https://elgolfolanzarote.com/",
+      "rating": 4.3
+    },
+    {
+      "name": "Restaurante Mar Azul",
+      "website": "https://instagram.com/mar.azul.casa.luis?utm_medium=copy_link",
+      "rating": 4.3
+    },
+    {
+      "name": "La Taberna Del Mar",
+      "website": "http://tabernadelmarlanzarote.es/",
+      "rating": 4.3
+    }
+  ]
+}
