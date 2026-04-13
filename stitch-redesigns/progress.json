@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Casa Carlos",
+    "status": "failed",
+    "error": "Command failed: spawnSync /bin/sh ETIMEDOUT\n"
+  }
+]

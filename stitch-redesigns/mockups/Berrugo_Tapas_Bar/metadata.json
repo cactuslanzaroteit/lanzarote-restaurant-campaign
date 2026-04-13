@@ -1,0 +1,30 @@
+{
+  "restaurant": "Berrugo Tapas Bar",
+  "location": "Marina Rubicon, Playa Blanca, Lanzarote",
+  "cuisine": "Traditional Spanish Tapas",
+  "stitch_project_id": "15018478727760075693",
+  "stitch_screen_id": "4cdb140affed43b9bcee4c96c28ea7c6",
+  "generated_date": "2026-04-13T11:48:00Z",
+  "mockup_size": "2880x6908",
+  "mockup_file_size_mb": 7.8,
+  "design_system": "Volcanic Artisan",
+  "color_palette": [
+    "terracotta",
+    "olive green"
+  ],
+  "typography": [
+    "Newsreader",
+    "Manrope"
+  ],
+  "features": [
+    "hero_with_tagline",
+    "tapas_section",
+    "location_info",
+    "contact_display"
+  ],
+  "gmail_draft_id": "r-87517488002672093",
+  "status": "draft_updated",
+  "notion_page_id": "33aa0ece-bc23-8127-bfb5-e2a2c74468ae",
+  "notion_updated": true,
+  "notion_update_date": "2026-04-13T14:10:00Z"
+}
